@@ -4,7 +4,7 @@ const bot = new Client()
 
 const ping = require('minecraft-server-util')
 
-bot.login(process.env.token)
+const token = 'NzA3MjQ4NjIzNjI4MzIwODE4.XrKDbg._XUGUk1Io6f21yg4x5zhwdhJZoA'
 
 const PREFIX = '.'
 
